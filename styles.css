@@ -29,6 +29,9 @@
 .daily-count{font-size:12px;color:#657087;white-space:nowrap}
 .activity-day-top{justify-content:center;padding-bottom:14px}.activity-metric-list{display:grid;gap:7px}.activity-metric-row{width:100%;display:flex;align-items:center;gap:9px;min-height:49px;padding:8px 10px;border:1px solid #edf0f7;border-radius:13px;background:#f8f9fd;color:#283247;text-align:left;transition:background .16s,transform .16s,border-color .16s}.activity-metric-row:hover{background:#eff4ff;border-color:#dce8ff}.activity-metric-row:active{transform:scale(.985)}.activity-metric-row:focus-visible{outline:2px solid var(--blue);outline-offset:2px}.activity-metric-icon{width:28px;height:28px;display:grid;place-items:center;border-radius:9px;background:#fff;flex:none}.activity-metric-icon svg{width:17px;height:17px}.activity-metric-name{flex:1;font-size:12px;font-weight:650}.activity-metric-row strong{font-size:16px;font-variant-numeric:tabular-nums;white-space:nowrap}.activity-metric-row small{font-size:10px;color:#8e98a8;font-weight:500}.activity-metric-chevron{width:16px;height:16px;color:#9aa8bd}.activity-metric-chevron svg{width:16px;height:16px}
 .metric-hero{padding:17px 20px 18px;min-height:104px}.metric-hero-head{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;min-height:17px}.metric-hero-head .eyebrow{flex:1;min-width:0}.metric-hero-time{flex:none;max-width:60%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:right;font-size:10px;line-height:17px;color:#8b94a5;font-variant-numeric:tabular-nums}.metric-hero .metric-number{margin-top:7px}.page>.metric-hero{margin-top:0}.page>.metric-hero+.stat-grid,.page>.action-row+.stat-grid{margin-top:14px}.page>.metric-hero+.section-title,.page>.action-row+.section-title{margin-top:16px}.page>.stat-grid+.chart-card,.page>.stat-grid+.sleep-stage-card,.page>.stat-grid+.card-padding,.page>.metric-hero+.chart-card,.page>.metric-hero+.sleep-stage-card,.page>.metric-hero+.card-padding,.page>.action-row+.chart-card,.page>.action-row+.sleep-stage-card,.page>.action-row+.card-padding{margin-top:17px}
+.metric-hero-recent .eyebrow{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 6px}
+.metric-hero-recent .metric-hero-time{max-width:none;text-align:left}
+.metric-hero .metric-hero-status{position:absolute;right:15px;bottom:12px;width:min(126px,37%);height:auto;aspect-ratio:2;object-fit:contain}
 .record-copy strong{font-size:13px;line-height:1.35;font-variant-numeric:tabular-nums}
 .hrv-chart-card .hrv-metric-tabs{margin:0 0 12px;gap:2px;padding:3px;border-radius:12px}.hrv-chart-card .hrv-metric-tabs button{min-width:0;padding:6px 2px;font-size:11px;white-space:nowrap}.hrv-chart-card .hrv-metric-tabs button:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
 .source-priority-list{overflow:hidden}.priority-row{min-height:54px;display:flex;align-items:center;gap:10px;padding:8px 13px;border-bottom:1px solid #edf0f5}.priority-row:last-child{border-bottom:0}.priority-row strong{font-size:13px;font-weight:650;flex:1}.priority-rank{width:22px;height:22px;border-radius:8px;background:#edf4ff;color:#3c7df0;display:grid;place-items:center;font-size:11px;font-weight:800}.priority-actions{display:flex;gap:5px}.priority-actions button{width:29px;height:29px;border:1px solid #e7ebf3;border-radius:9px;background:#f8faff;color:#5e86cb;font-size:16px;line-height:1}.priority-actions button:disabled{color:#c6ccd7;background:#f6f7fa;cursor:default}.setting-subtitle{display:block;color:#9ba4b5;font-size:10px;margin-top:4px}.minor-action{border:0;background:#f2f5fa;color:#7e899d;border-radius:9px;padding:7px 10px;font-size:11px}.settings-actions{display:grid;gap:9px;margin-top:11px}.settings-actions button{min-height:44px;display:flex;align-items:center;justify-content:center;gap:5px}.settings-actions svg{width:17px;height:17px}.settings-group-list{display:grid;gap:15px}.settings-group-title{font-size:12px;font-weight:700;color:#808a9d;margin:0 0 7px 3px}.settings-group .setting-value{max-width:170px;text-align:right}.settings-group .setting-value svg{flex:none}.guide-steps{display:grid;grid-template-columns:23px 1fr;gap:10px 9px;align-items:start;margin:5px 0 18px}.guide-steps span{width:23px;height:23px;border-radius:50%;background:#eaf2ff;color:#3478f6;display:grid;place-items:center;font-size:11px;font-weight:750}.guide-steps p{margin:2px 0 0;color:#48566d}.agent-bubble{background:#f2f6ff;border-radius:16px 16px 16px 4px;padding:13px 15px;color:#526780;font-size:13px;margin-bottom:16px}.auth-flow-card{padding:27px 20px;text-align:center;margin-top:18px}.auth-flow-icon{width:52px;height:52px;border-radius:18px;background:#eaf2ff;color:#3478f6;display:grid;place-items:center;margin:0 auto 15px}.auth-flow-card h2{font-size:19px;margin:0 0 7px}.auth-flow-card p{font-size:12px;color:#8690a1;margin:0 0 22px}.auth-flow-card .primary-button{min-height:48px}
@@ -43,7 +46,111 @@
 .hrv-frequency-empty{height:150px;display:grid;place-items:center;background:#fafbfe;border-radius:10px;color:#99a2b3;font-size:12px}
 .heart-assessment-card{margin-top:17px}.heart-assessment-card .heart-assessment-tabs{margin:0 0 12px;gap:2px;padding:3px;border-radius:12px}.heart-assessment-card .heart-assessment-tabs button{min-width:0;padding:6px 2px;font-size:10px;white-space:nowrap}.assessment-detail-sheet{max-height:85%}.assessment-detail-list{display:grid;gap:9px}.assessment-detail-metric{padding:13px 14px 12px;border:1px solid #eef1f7;border-radius:14px;background:#f8f9fd}.assessment-detail-heading{display:flex;align-items:center;justify-content:space-between;gap:8px}.assessment-detail-heading>span{color:#778399;font-size:12px}.assessment-detail-heading strong{display:flex;align-items:baseline;gap:3px;font-size:22px;font-variant-numeric:tabular-nums}.assessment-detail-heading strong small{font-size:12px;color:#687489;font-weight:500}.assessment-detail-metric>small{display:block;margin-top:9px;font-size:10px;color:#929bad}.assessment-status{color:#e36770;font-size:18px;font-style:normal;margin-left:3px}.assessment-range-track{height:9px;position:relative;margin:17px 6px 0 0;border-radius:99px;background:linear-gradient(to right,#f4c85c 0 var(--range-low),#5dcfa9 var(--range-low) var(--range-high),#ff889b var(--range-high) 100%)}.assessment-range-marker{position:absolute;top:50%;width:17px;height:17px;transform:translate(-50%,-50%);border-radius:50%;background:#fff;border:3px solid #5dcfa9;box-shadow:0 1px 5px #26314938}.assessment-range-marker.high{border-color:#ff6c88}.assessment-range-marker.low{border-color:#e8b538}
 .assessment-range-track{background:linear-gradient(to right,var(--range-color-1) 0 var(--range-low),var(--range-color-2) var(--range-low) var(--range-high),var(--range-color-3) var(--range-high) 100%)}.assessment-day-range-track{height:12px;margin-top:18px}.assessment-day-range-span{position:absolute;z-index:1;top:50%;height:6px;transform:translateY(-50%);border-radius:99px;background:#3979ea}.assessment-day-range-end{position:absolute;z-index:2;top:50%;width:17px;height:17px;transform:translate(-50%,-50%);border:3px solid #3979ea;border-radius:50%;background:#fff}
+.mental-assessment-card .heart-assessment-tabs button:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
 .chart-support-state{position:relative}.chart-support-state>svg{filter:blur(2.6px);opacity:.52}.chart-support-message{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#68758d;font-size:12px;font-weight:700;text-align:center;pointer-events:none}.chart-support-message span{padding:9px 15px;border:1px solid #e7ebf3;border-radius:10px;background:#fff;box-shadow:0 3px 12px #25365a12}
 .source-order-row strong{min-width:0;overflow-wrap:anywhere}.source-history-status{flex:none;border-radius:7px;background:#f0f2f6;color:#7f899a;font-size:10px;padding:4px 6px;white-space:nowrap}
 .source-order-name{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}.source-order-name strong{display:block;flex:none}.source-order-name small{display:block;color:#98a0ae;font-size:10px;font-weight:500;line-height:1.3;overflow-wrap:anywhere}
 .source-order-row.source-history-row,.source-order-row.priority-row.source-history-row{background:#edf0f4}.source-history-row .source-order-name strong{color:#7f8795}.source-history-row .source-order-icon{background:#e2e7ef;color:#9aa3b2}.source-history-row .source-preferred{background:#e1e5ed;color:#7e8595}
+
+.sleep-page .metric-hero{margin:0 0 14px}
+.assessment-tier-badge{display:inline-block;padding:2px 5px;border-radius:6px;background:#e4f5ee;color:#246b57;font-size:10px;white-space:nowrap}
+.assessment-tier-badge[data-tone="watch"]{background:#fff3d7;color:#785318}
+.assessment-tier-badge[data-tone="alert"]{background:#fce8ec;color:#9b3850}
+.assessment-index-sheet .assessment-day-range-span{height:3px;background:#4c547275}
+.sleep-card{margin:0 0 14px;padding:14px}
+.sleep-card .chart-heading{padding:0 0 10px;gap:8px}
+.sleep-card .chart-heading h2{font-size:15px}
+.sleep-card .text-button{padding:6px 2px;min-height:32px}
+.sleep-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(88px,1fr));gap:7px;margin:0}
+.sleep-facts div{min-width:0;border-radius:10px;background:#f5f4fa;padding:8px 9px}
+.sleep-facts dt{font-size:11px;color:#52617b;line-height:1.45}
+.sleep-facts dd{margin:3px 0 0;font-size:14px;line-height:1.45;font-weight:700;font-variant-numeric:tabular-nums}
+.sleep-structure-durations{margin-bottom:8px}
+.sleep-structure-durations .sleep-facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sleep-structure-comment{display:flex;align-items:center;gap:6px;margin-top:5px;padding:5px 7px;border-radius:10px;background:#f5f4fa;color:#43526d}
+.sleep-structure-comment img{display:block;flex:none;object-fit:contain}
+.sleep-structure-comment p{margin:0;font-size:12px;line-height:1.5}
+.sleep-structure-comment strong{color:#6250c4;font-weight:750;font-variant-numeric:tabular-nums;white-space:nowrap}
+.sleep-score-area{display:block;margin:0 0 14px}
+.sleep-score{width:124px;max-width:100%;margin:auto;display:grid;place-items:center}
+.sleep-score svg,.sleep-score>strong,.sleep-score-average{grid-area:1/1}
+.sleep-score svg{display:block;width:100%;height:auto}
+.sleep-score strong{color:#6250cb;font-size:34px;line-height:1;font-variant-numeric:tabular-nums}
+.sleep-score-with-status{position:relative}
+.sleep-score-sticker{position:absolute;top:0;left:calc(50% + 62px);width:min(86px,calc(50% - 62px));pointer-events:none}
+.sleep-score-badge{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain}
+.sleep-score-connector{position:absolute;left:-14px;bottom:-13px;width:47px;height:47px;object-fit:contain}
+.sleep-stage-grid{margin:0 0 14px}
+.sleep-stage-tile{min-width:0;display:flex;flex-direction:column;justify-content:space-between;gap:8px;padding:11px 10px;color:var(--ink);text-align:left;cursor:pointer}
+.sleep-stage-tile-empty{cursor:default}
+.sleep-stage-tile:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.sleep-stage-tile[aria-pressed="true"]{border-color:#a395e3;background:#f6f3fd}
+.sleep-stage-muted{fill:#dce0e8}
+.sleep-stage-tile-head,.sleep-stage-tile-body{display:flex;align-items:center;gap:5px;white-space:nowrap}
+.sleep-stage-tile-head{justify-content:space-between;font-size:11px;color:#52617b}
+.sleep-stage-name{display:inline-flex;align-items:center;gap:4px;font-weight:650}
+.sleep-stage-name i{width:8px;height:8px;border-radius:50%;flex:none}
+.sleep-stage-percent,.sleep-stage-time{font-variant-numeric:tabular-nums}
+.sleep-stage-time{display:inline-flex;align-items:baseline;gap:2px}
+.sleep-stage-time b{font-size:21px;line-height:1.1}
+.sleep-stage-time small{font-size:10px;color:#52617b}
+.sleep-stage-status{flex:none;text-align:center;border-radius:8px;padding:3px 4px;font-size:10px;font-weight:650}
+.sleep-stage-status.normal{background:#eaf6ef;color:#31684e}
+.sleep-stage-status.low,.sleep-stage-status.high{background:#fff2e3;color:#8a511f}
+.sleep-vitals-chart{margin-top:6px}
+.sleep-vitals-chart-title{font-size:12px;font-weight:700;fill:#293752}
+.sleep-vitals-chart-axis{font-size:9px;fill:#586783;font-variant-numeric:tabular-nums}
+.sleep-vitals-chart-empty{font-size:12px;fill:#586783;font-weight:650}
+.sleep-vital-extreme{font-size:10px;font-weight:750;text-anchor:middle;font-variant-numeric:tabular-nums;paint-order:stroke;stroke:#fff;stroke-width:2px}
+.sleep-vitals-chart :is([data-sleep-vital-hour],[data-sleep-vital-night]){cursor:pointer}
+.sleep-vitals-chart :is([data-sleep-vital-hour],[data-sleep-vital-night]):focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
+.sleep-overview{padding:10px 12px 12px}
+.sleep-overview-header{display:flex;align-items:center;gap:10px;padding:0 2px 9px;border-bottom:1px solid #eceaf4}
+.sleep-overview-summary{flex:1;min-width:0}
+.sleep-overview-statuses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin:0;padding:0;list-style:none}
+.sleep-overview-statuses li{display:flex;align-items:center;gap:2px;min-width:0}
+.sleep-overview-statuses .sleep-score-badge{width:32px;min-width:0;flex:0 1 32px}
+.sleep-overview-state-count{color:#52617b;font-size:11px;font-weight:600;line-height:1.2;font-variant-numeric:tabular-nums;white-space:nowrap}
+.sleep-overview-count{margin:6px 0 0;color:#52617b;font-size:12px;line-height:1.45}
+.sleep-overview-header>.sleep-score-area{flex:none;margin:0}
+.sleep-overview-header .sleep-score{width:clamp(88px,26vw,100px)}
+.sleep-score-average{display:grid;justify-items:center;gap:3px}
+.sleep-score-average small{color:#52617b;font-size:10px;line-height:1}
+.sleep-score-average strong{font-size:31px}
+.sleep-calendar{--sleep-calendar-ring:32px;padding-top:9px}
+.sleep-overview-week .sleep-calendar{--sleep-calendar-ring:40px}
+.sleep-calendar-weekdays,.sleep-calendar-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));column-gap:2px;text-align:center}
+.sleep-calendar-weekdays{color:#52617b;font-size:11px;margin-bottom:4px}
+.sleep-calendar-days{row-gap:3px}
+.sleep-calendar-day{display:grid;grid-template:var(--sleep-calendar-ring) 15px/minmax(0,1fr);place-items:center;min-width:0;padding:2px 0;border:0;border-radius:9px;background:transparent;font:inherit}
+button.sleep-calendar-day{cursor:pointer}
+button.sleep-calendar-day:hover,button.sleep-calendar-day:active{background:#f5f2fe}
+.sleep-calendar-day:focus-visible{outline:2px solid var(--blue);outline-offset:0}
+.sleep-calendar-date{color:#757575;font-size:12px;font-weight:650;font-variant-numeric:tabular-nums}
+.sleep-calendar-future .sleep-calendar-date{color:#000}
+.sleep-calendar .sleep-score-area{width:100%;margin:0}
+.sleep-calendar .sleep-score{width:var(--sleep-calendar-ring)}
+.sleep-calendar .sleep-score strong{font-size:13px}
+.sleep-calendar-duration{color:#757575;font-size:10px;font-weight:500;line-height:1.1;white-space:nowrap;font-variant-numeric:tabular-nums}
+@media(max-width:350px){.sleep-overview{padding-inline:8px}}
+.sleep-period-structure-chart [data-sleep-night]{cursor:pointer}
+.sleep-period-structure-chart [data-sleep-night]:focus-visible{outline:2px solid var(--blue)}
+.sleep-period-comment{background:#edeafb}
+.sleep-period-comment strong{white-space:normal}
+.sleep-detail-sheet .sleep-facts{grid-template-columns:1fr;margin-top:12px}
+.sleep-report-sheet{max-height:90%;background:#f5f5fa;padding-inline:14px;scrollbar-width:none}
+.sleep-report-sheet,.sleep-detail-sheet{overscroll-behavior:contain}
+.sleep-report-sheet::-webkit-scrollbar{display:none}
+.sleep-report-sheet .hrv-detail-head,.sleep-report-sheet .hrv-detail-meta{padding-inline:4px}
+.sleep-detail-sheet .chart-box{margin-top:10px}
+.sleep-detail-sheet .hrv-detail-meta{line-height:1.55}
+.sleep-sheet-meta{flex-wrap:wrap;column-gap:6px;row-gap:2px}
+.sleep-sheet-meta span{white-space:nowrap}
+.sleep-segment-duration .sleep-stage-time b{font-size:32px}
+.sleep-segment-duration .sleep-stage-time small{font-size:12px}
+.sleep-vital-stat-list{display:grid;gap:8px}
+.sleep-vital-stats-card{padding:10px 12px;border-radius:12px;background:#f5f4fa}
+.sleep-vital-stats-card h3{margin:0 0 8px;font-size:13px;color:#293752}
+.sleep-detail-sheet .sleep-vital-stats-card .sleep-facts{grid-template-columns:repeat(3,minmax(0,1fr));margin:0}
+.sleep-vital-stats-card .sleep-facts div{padding:0;background:transparent}
+.sleep-vital-stats-card dd{white-space:nowrap}
